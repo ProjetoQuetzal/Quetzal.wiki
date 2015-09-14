@@ -11,5 +11,6 @@
 ## 2 - Unidades Organizacionais
 
 ## 3 - Diagrama de Domínio
+![](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/Diagrama_UC.png)
 
 ## 4 - Referências
