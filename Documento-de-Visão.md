@@ -87,9 +87,9 @@ Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, 
 
 | Responsabilidades| Descrição| Nome|
 |:-------:|:----------------:|:------------------------------------------:|
-| Gerente de Configuração | Responsável por estabelecer como será a manutenção dos itens de configuração do projeto | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
+| Gerente de Configuração | Responsável por estabelecer como será a manutenção dos itens de configuração do projeto | Bruno Contessotto | 
 | Desenvolvedor | Quem irá desenvolver e testar o sistema proposto de acordo com as regras pré definidas | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
-| Gerente de projeto | Responsável por gerenciar a equipe, analisa a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_ | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
+| Gerente de projeto | Responsável por gerenciar a equipe, analisa a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_ | Paulo Markes | 
 | Avaliadora | Irá avaliar os artefatos produzidos durante o projeto, e dando um feedback para os desenvolvedores e o gerente, auxiliando na qualidade dos artefatos gerados futuramente | Milene Serrano | 
 Tabela 4 - Descrição dos _Stakeholders_
 
@@ -111,7 +111,7 @@ Nessa seção será apresentado na Tabela 6 as necessidades dos usuários identi
 
 | Identificador | Necessidade | Soluções Propostas |
 |:------:|:----------------:|:--------------------------:|
-| NC01 | Visualisar equipe em que está inserido | Um sistema onde o usuário possa aceitar fazer parte de uma equipe e possa ver em que equipe está inserido |
+| NC01 | Visualizar equipe em que está inserido | Um sistema onde o usuário possa aceitar fazer parte de uma equipe e possa ver em que equipe está inserido |
 | NC02 | Gerenciar equipe | Um sistema que permita analisar uma equipe envolvida com um projeto e elaborar relatórios com o desempenho de cada um na equipe|
 | NC03 | Gerenciar projetos | Um sistema onde é possível criar novos projetos e acompanhar o andamento dos projetos existentes|
 Tabela 6 - Necessidades dos envolvidos
