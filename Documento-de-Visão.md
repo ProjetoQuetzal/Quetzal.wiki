@@ -64,7 +64,7 @@ Nesse item é apresentado o objetivo principal e a importância do projeto para 
   </tr>
   <tr>
     <td> Que </td>
-    <td> auxilia no controle das equipes e dos membros individualmente </td>
+    <td> Auxilia no controle das equipes e dos membros individualmente </td>
   </tr>
   <tr>
     <td> Ao contrário do </td>
@@ -94,6 +94,16 @@ Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, 
 Tabela 4 - Descrição dos _Stakeholders_
 
 ### 3.2 - Descrição dos usuários
+
+A tabela abaixo determina as principais responsabilidades de cada usuário além de uma breve descrição de cada um.
+
+| Nome| Descrição| Responsabilidades|
+|:-------:|:----------------:|:------------------------------------------:|
+| Membro | Usuário que possui uma conta no sistema e tem acesso apenas à funcionalidades básicas | criar cadastro, editar dados do cadastro, excluir conta, aceitar fazer parte de uma equipe| 
+| Membro de Equipe |Usuário que está inserido dentro da equipe de um projeto, tem acesso à todas as funcionalidades do Membro comum e tem algumas a mais |atualizar informações do projeto, ver projeto inserido | 
+| Gerente de projeto | Responsável por gerenciar a equipe, assegurar a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_, tem acesso às funcionalidades dos demais usuários acima mencionados | selecionar membros do projeto, gerar relatório, editar relatório, enviar relatório, excluir relatório | 
+| Diretor de Projetos |Irá gerenciar todos os projetos, garantindo um feedback sempre que possível do desempenho de cada equipe dentro do projeto na qual está inserida | criar projeto, selecionar gerente, ver projetos, aprovar membros dos projetos, excluir projeto | 
+Tabela 5 - Resumo dos usuários
 
 ### 3.3 - Principais necessidades dos usuários e envolvidos
 
