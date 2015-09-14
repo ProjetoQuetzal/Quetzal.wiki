@@ -122,10 +122,24 @@ O objetivo principal do produto é auxiliar a InSoft a gerenciar seus membros em
 
 ## 5 - Recursos do Produto
 
+A partir da análise das necessidades observadas no tópico 3, foi possível determinar as características que levariam aos principais recursos do sistema, conforme pode ser observado na tabela a seguir. 
+
+| Identificador de Necessidades | Identificador das Características | Descrição |
+|:-----------:|:--------------:|:---------------------------:|
+| NC01 | CR01 | Permitir a criação de um cadastro |
+       | CR02 | Permitir fazer parte de uma equipe |
+       | CR03 | Permitir visualizar informações do projeto (em que está inserido) |
+       | CR04 | Permitir atualizar os dados do projeto, quando necessário |
+| NC02 | CR05 | Manter os relatórios de acompanhamento de equipe |
+       | CR06 | Selecionar membros para fazer parte da equipe de desenvolvimento de um projeto específico |
+| NC03 | CR07 | Criar um projeto |
+       | CR08 | Determinar um gerente ao projeto criado |
+       | CR09 | Aprovar equipe proposta pelo gerente da equipe ligada ao projeto |
+       | CR10 | Acompanhar os projetos que estão em andamento |
+       | CR11 | Excluir projetos quando cancelados |
+Tabela 7 - Características do Sistema proposto
 ## 6 - Requisitos Funcionais
 
-## 7 - Requisitos Não-Funcionais
-
-## 8 - Referências
+## 7 - Referências
 
 
