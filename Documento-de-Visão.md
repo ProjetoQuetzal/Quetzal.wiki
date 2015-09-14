@@ -42,7 +42,9 @@ Tabela 2 - Framework de descrição de problemas
 
 ### 2.2 - Diagrama de causa-efeito
 
-![teste]
+O diagrama de causa-efeito, também conhecido como _fishbone_, apresenta as causas principais que levam ao problema. A figura abaixo apresenta as causas e o problema principal que levam ao ProjetoQuetzal.
+![Fishbone] (https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/fishbone%20-%20Fishbone%20Diagram.png?raw=true)
+Figura 1 - Fishbone. Fonte: autor
 ### 2.3 - Sentença de posição do produto
 
 Nesse item é apresentado o objetivo principal e a importância do projeto para os seus usuários, bem como uma comparação com uma outra ferramenta que pode ser uma concorrente em alguns dos aspectos abordados pelo sistema aqui proposto.
