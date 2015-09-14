@@ -14,7 +14,7 @@
 ## 3 - Descrição dos Casos de Uso
 
 * [Especificação de caso de uso - Montar Equipe]
-(https://github.com/ShutUpPaulo/Quetzal/wiki/Modelo-de-Caso-de-Uso---Montar-Equipe)
+(https://github.com/ProjetoQuetzal/Quetzal/wiki/Modelo-de-Caso-de-Uso---Montar-Equipe)
 
 * [Especificação de caso de uso - Manter Perfil]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Modelo-de-Caso-de-Uso---Manter-Perfil)
