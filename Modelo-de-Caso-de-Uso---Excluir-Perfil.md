@@ -17,7 +17,7 @@ Membro da empresa.
 
 O usuário deve estar logado no sistema.
 
-**Fluxo Principal - Editar perfil:**
+**Fluxo Principal - Excluir perfil:**
 
 1. O usuário seleciona a opção para excluir perfil.
 2. O sistema apresenta a mensagem de confirmação **[MSG01]**.
