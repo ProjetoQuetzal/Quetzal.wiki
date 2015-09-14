@@ -11,6 +11,7 @@
 
 ## 2 - Diagrama de Caso de Uso
 
+![Diagrama de Caso de Uso](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/Diagrama_UC.png?raw=true)
 ## 3 - Descrição dos Casos de Uso
 
 * [Especificação de caso de uso - Montar Equipe]
