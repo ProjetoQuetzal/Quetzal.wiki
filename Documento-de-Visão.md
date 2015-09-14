@@ -122,7 +122,7 @@ O objetivo principal do produto é auxiliar a InSoft a gerenciar seus membros em
 
 ## 5 - Recursos do Produto
 
-A partir da análise das necessidades observadas no tópico 3, foi possível determinar as características que levariam aos principais recursos do sistema, conforme pode ser observado na tabela a seguir. 
+A partir da análise das necessidades observadas no tópico 3, foi possível determinar as características que levaram aos principais recursos do sistema, conforme pode ser observado na tabela a seguir. 
 
 | Identificador de Necessidades | Identificador das Características | Descrição |
 |:-----------:|:--------------:|:---------------------------:|
@@ -138,7 +138,30 @@ A partir da análise das necessidades observadas no tópico 3, foi possível det
        | CR10 | Acompanhar os projetos que estão em andamento |
        | CR11 | Excluir projetos quando cancelados |
 Tabela 7 - Características do Sistema proposto
+
 ## 6 - Requisitos Funcionais
+
+A tabela contida nessa seção apresenta todos os requisitos identificados a partir das características, mostrando as funcionalidades que estarão presentes no sistema.
+
+| Identificador da Característica | Identificador dos Requisitos | Descrição |
+|:-----------:|:-----------:|:-------------------------:|
+| CR01 | RF01 | O sistema deverá permitir que o membro crie um cadastro |
+|      | RF02 | O sistema deverá permitir que o membro edite o seu cadastro |
+|      | RF03 | O sistema deverá permitir que o membro exclua o cadastro |
+| CR02 | RF04 | O sistema deverá permitir que o membro participe de uma equipe |
+| CR03 | RF05 | O sistema deverá permitir que o membro de equipe visualize as informações do projeto em que está inserido |
+| CR04 | RF06 | O sistema deverá permitir que o membro de equipe atualize as informações do projeto |
+| CR05 | RF07 | O sistema deverá permitir que o gerente crie o relatório de acompanhamento do projeto |
+|      | RF08 | O sistema deverá permitir que o gerente edite o relatório de acompanhamento do projeto |
+|      | RF09 | O sistema deverá permitir que o gerente envie o relatório de acompanhamento do projeto |
+|      | RF10 | O sistema deverá permitir que o gerente exclua o relatório de acompanhamento do projeto |
+| CR06 | RF11 | O sistema deverá permitir que o gerente selecionem membros para compor a equipe que irá desenvolver o projeto |
+| CR07 | RF12 | O sistema deverá permitir que o Diretor de Projetos crie um projeto |
+| CR08 | RF13 | O sistema deverá permitir que o Diretor de Projetos selecione um gerente para o projeto |
+| CR09 | RF14 | O sistema deverá permitir que o Diretor de Projetos aprove a equipe proposta pelo gerente da equipe ligado ao projeto |
+| CR10 | RF15 | O sistema deverá permitir que o Diretor de Projetos acompanhe os projetos em andamento |
+| CR11 | RF16 | O sistema deverá permitir que o Diretor de Projetos exclua um projeto cancelado |
+Tabela 8 - Requisitos Funcionais do sistema
 
 ## 7 - Referências
 
