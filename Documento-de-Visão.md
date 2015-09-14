@@ -118,6 +118,8 @@ Tabela 6 - Necessidades dos envolvidos
 
 ## 4 - Visão Geral do Produto
 
+O objetivo principal do produto é auxiliar a InSoft a gerenciar seus membros em diversos aspectos: analisar o andamento e nível de empenho de cada um individualmente; gerenciar a execução de projetos por meio de equipes desenvolvedoras e gerenciar os projetos que estejam em andamento; bem como auxiliar na distribuição de tarefas para cada membro.
+
 ## 5 - Recursos do Produto
 
 ## 6 - Requisitos Funcionais
