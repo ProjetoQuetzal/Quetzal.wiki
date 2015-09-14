@@ -155,7 +155,7 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 |      | RF08 | O sistema deverá permitir que o gerente edite o relatório de acompanhamento do projeto |
 |      | RF09 | O sistema deverá permitir que o gerente envie o relatório de acompanhamento do projeto |
 |      | RF10 | O sistema deverá permitir que o gerente exclua o relatório de acompanhamento do projeto |
-| CR06 | RF11 | O sistema deverá permitir que o gerente selecionem membros para compor a equipe que irá desenvolver o projeto |
+| CR06 | RF11 | O sistema deverá permitir que o gerente selecione membros para compor a equipe que irá desenvolver o projeto |
 | CR07 | RF12 | O sistema deverá permitir que o Diretor de Projetos crie um projeto |
 | CR08 | RF13 | O sistema deverá permitir que o Diretor de Projetos selecione um gerente para o projeto |
 | CR09 | RF14 | O sistema deverá permitir que o Diretor de Projetos aprove a equipe proposta pelo gerente da equipe ligado ao projeto |
