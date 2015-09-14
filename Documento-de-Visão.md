@@ -107,7 +107,12 @@ Tabela 5 - Resumo dos usuários
 
 ### 3.3 - Principais necessidades dos usuários e envolvidos
 
-Nessa seção
+Nessa seção será apresentado na Tabela 6 as necessidades dos usuários identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
+
+| Identificador | Necessidade | Soluções Propostas |
+|:------:|:-----------------:|:----------------------------:|
+| NC01 | 
+
 ## 4 - Visão Geral do Produto
 
 ## 5 - Recursos do Produto
