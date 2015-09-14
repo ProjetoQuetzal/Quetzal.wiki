@@ -5,6 +5,7 @@
 |:---:|:-----:|:--------:|:----:|
 | 11/09/2015| 0.1| Criação do Documento| Paulo Markes|
 | 13/09/2015| 0.2| Criação do esqueleto do documento| Paulo Markes|
+| 13/09/2015| 1.0| Elaboração do documento| Paulo Markes|
 Tabela 1 - Histórico de Versão
 
 ***
