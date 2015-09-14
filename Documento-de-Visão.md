@@ -110,8 +110,11 @@ Tabela 5 - Resumo dos usuários
 Nessa seção será apresentado na Tabela 6 as necessidades dos usuários identificadas até o momento e as soluções propostas. A cada necessidade será atribuído um identificador para garantir a rastreabilidade das características e requisitos que surgirão a partir das necessidades.
 
 | Identificador | Necessidade | Soluções Propostas |
-|:------:|:-----------------:|:----------------------------:|
-| NC01 | 
+|:------:|:----------------:|:--------------------------:|
+| NC01 | Visualisar equipe em que está inserido | Um sistema onde o usuário possa aceitar fazer parte de uma equipe e possa ver em que equipe está inserido |
+| NC02 | Gerenciar equipe | Um sistema que permita analisar uma equipe envolvida com um projeto e elaborar relatórios com o desempenho de cada um na equipe|
+| NC03 | Gerenciar projetos | Um sistema onde é possível criar novos projetos e acompanhar o andamento dos projetos existentes|
+Tabela 6 - Necessidades dos envolvidos
 
 ## 4 - Visão Geral do Produto
 
