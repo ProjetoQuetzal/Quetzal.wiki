@@ -12,6 +12,8 @@
 ***
 ## Siglas
 
+API
+
 CR
 
 FE
@@ -23,6 +25,8 @@ NC
 RF
 
 RN
+
+SWEBOK 
 
 TMES
 
@@ -45,23 +49,25 @@ TMES
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### D
 
+Desenho de Software - O termo Desenho de Software, no contexto desse projeto, refere-se à disciplina do curso de Engenharia de Software. Desenho de Software é ainda, segundo o SWEBOK[1](Glossário#SWEBOK), o processo de definição da arquitetura, dos componentes, da interface e de outras características dos componentes do sistema e do resultado esperado, para resolver o problema identificado na fase de requisitos.
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### E
 
-Empresa Júnior 
+Empresa Júnior -
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### F
 
-Funifier
+Funifier - 
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### G
 
-Gamification
+Gamification - 
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -71,7 +77,7 @@ Gamification
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### I
 
-InSoft
+InSoft - 
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -105,7 +111,7 @@ InSoft
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### Q
 
-Quetzal 
+Quetzal - 
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -119,6 +125,7 @@ Quetzal
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### T
 
+Trello - 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### U
