@@ -27,7 +27,7 @@ TMES
 ***
 
 ## Termos Conceituais:
-[Voltar ao Topo](Glossário#siglas)
+[Voltar ao Topo](Glossário)
 
 ### A
 
