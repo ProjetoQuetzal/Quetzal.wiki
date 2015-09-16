@@ -1,3 +1,5 @@
+# Bem vindo ao Glossário! 
+
 ### [Siglas](Glossário#siglas)
 
 
@@ -27,7 +29,7 @@ TMES
 ***
 
 ## Termos Conceituais:
-[Voltar ao Topo](Glossário)
+[Voltar ao Topo](Glossário#Bem)
 
 ### A
 
