@@ -29,7 +29,7 @@ TMES
 ***
 
 ## Termos Conceituais:
-[Voltar ao Topo](Glossário#Bem)
+[Voltar ao Topo](Glossário#)
 
 ### A
 
