@@ -49,19 +49,19 @@ TMES
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### D
 
-Desenho de Software - O termo Desenho de Software, no contexto desse projeto, refere-se à disciplina do curso de Engenharia de Software. Desenho de Software é ainda, segundo o [[SWEBOK](Glossário#SWEBOK)], o processo de definição da arquitetura, dos componentes, da interface e de outras características dos componentes do sistema e do resultado esperado, para resolver o problema identificado na fase de requisitos.
+**Desenho de Software -** O termo Desenho de Software, no contexto desse projeto, refere-se à disciplina do curso de Engenharia de Software. Desenho de Software é também, segundo o SWEBOK[[1](GlossárioSWEBOK)], o processo de definição da arquitetura, dos componentes, da interface e de outras características dos componentes do sistema e do resultado esperado, para resolver o problema identificado na fase de requisitos.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### E
 
-Empresa Júnior -
+**Empresa Júnior -** Empresa Júnior é uma associação civil sem fins lucrativos e com fins educativos, que tem entre seus principais objetivos: a capacitação de seus membros, a vivência empresarial, além de causar transformação na sociedade.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### F
 
-Funifier - 
+**Funifier -** Plataforma para o desenvolvimento de projetos de [[Gamification](Glossário#Gamification)] e possui diversas integrações para se adequar às necessidades de seus clientes. Mais informações em: http://www.funifier.com/ .
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
