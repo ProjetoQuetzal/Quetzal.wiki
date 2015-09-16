@@ -49,7 +49,7 @@ TMES
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### D
 
-Desenho de Software - O termo Desenho de Software, no contexto desse projeto, refere-se à disciplina do curso de Engenharia de Software. Desenho de Software é ainda, segundo o SWEBOK [[1]](Glossário#SWEBOK), o processo de definição da arquitetura, dos componentes, da interface e de outras características dos componentes do sistema e do resultado esperado, para resolver o problema identificado na fase de requisitos.
+Desenho de Software - O termo Desenho de Software, no contexto desse projeto, refere-se à disciplina do curso de Engenharia de Software. Desenho de Software é ainda, segundo o [[SWEBOK](Glossário#SWEBOK)], o processo de definição da arquitetura, dos componentes, da interface e de outras características dos componentes do sistema e do resultado esperado, para resolver o problema identificado na fase de requisitos.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
