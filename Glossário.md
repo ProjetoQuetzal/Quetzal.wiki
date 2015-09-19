@@ -126,7 +126,8 @@ Quetzal -
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### T
 
-Trello - 
+**Trello -** Ferramenta Online para Gerenciamento de Projetos. Mais informações em: https://trello.com/ .
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### U
@@ -226,6 +227,8 @@ Trello -
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### R
 
+**Requisitos Funcionais -**  Requisito de sistema de software que especifica uma função que o sistema ou componente deve ser capaz de realizar.
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### S
@@ -260,3 +263,6 @@ Trello -
 
 ***
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
+
+##Referências:
+Leia mais em: Artigo Engenharia de Software 3 - Requisitos Não Funcionais http://www.devmedia.com.br/artigo-engenharia-de-software-3-requisitos-nao-funcionais/9525#ixzz3mDoy4DJW
