@@ -61,7 +61,7 @@ TMES
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### F
 
-**Funifier -** Plataforma para o desenvolvimento de projetos de [[Gamification](Glossário#Gamification)] e possui diversas integrações para se adequar às necessidades de seus clientes. Mais informações em: http://www.funifier.com/ .
+**Funifier -** Plataforma para o desenvolvimento de projetos de [[1](Glossário#g-1)] e possui diversas integrações para se adequar às necessidades de seus clientes. Mais informações em: http://www.funifier.com/ .
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
