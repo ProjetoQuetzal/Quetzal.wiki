@@ -12,23 +12,24 @@
 ***
 ## Siglas
 
-API
+API - _Application Programming Interface_ ou, em português, Interface de Programação de Aplicações. 
 
-CR
+CR - Características. Sigla utilizada para auxiliar na rastreabilidade das características do sistema.
 
-FE
+FE - Fluxo de Excessão.
 
-MSG
+MSG - Mensagem.
 
-NC
+NC - Necessidades. Sigla utilizada para auxiliar na rastreabilidade das necessidades do sistema.
 
-RF
 
-RN
+RF - Requisitos Funcionais. Sigla utilizada para auxiliar na rastreabilidade dos requisitos do sistema.
 
-<a name="SWEBOK"></a>SWEBOK
+RN - Regra de Negócio.
 
-TMES
+SWEBOK - Software Engineering Body of Knowledge. Guia de uso e aplicação das melhores práticas de Engenharia de Software
+
+TMES - Técnica de Medição e Estimativas de Software.
 
 ***
 
@@ -61,13 +62,13 @@ TMES
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### F
 
-**Funifier -** Plataforma para o desenvolvimento de projetos de [[1](Glossário#g-1)] e possui diversas integrações para se adequar às necessidades de seus clientes. Mais informações em: http://www.funifier.com/ .
+**Funifier -** Plataforma para o desenvolvimento de projetos de _Gamification_[[1](Glossário#g-1)] e possui diversas integrações para se adequar às necessidades de seus clientes. Mais informações em: http://www.funifier.com/ .
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### G
 
-Gamification - 
+**Gamification -** É a estratégia de interação entre pessoas e empresas com base no oferecimento de incentivos que estimulem o engajamento do público com as marcas de maneira lúdica, ou ainda aumentando a produtividade da empresa, quando aplicado internamente. Mais informações em: http://exame.abril.com.br/pme/noticias/o-que-e-gamification .
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -77,7 +78,7 @@ Gamification -
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### I
 
-InSoft - 
+**InSoft -** Empresa Júnior de Engenharia de Software da Universidade de Brasília - Campus Gama.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
