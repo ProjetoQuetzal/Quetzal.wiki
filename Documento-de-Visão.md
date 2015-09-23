@@ -6,6 +6,7 @@
 | 11/09/2015| 0.1| Criação do Documento| Paulo Markes|
 | 13/09/2015| 0.2| Criação do esqueleto do documento| Paulo Markes|
 | 13/09/2015| 1.0| Elaboração do documento| Paulo Markes|
+| 13/09/2015| 1.1| Alteração no Quadro de descrição dos _stakeholders_| Paulo Markes|
 Tabela 1 - Histórico de Versão
 
 ***
@@ -91,6 +92,7 @@ Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, 
 | Desenvolvedor | Quem irá desenvolver e testar o sistema proposto de acordo com as regras pré definidas | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
 | Gerente de projeto | Responsável por gerenciar a equipe, analisa a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_ | Paulo Markes | 
 | Desenvolvedor de _Gamification_ | Responsável por aplicar a gamificação no Gerenciamento de Pesssoas dentro da empresa | Bruno Contessotto, Fillipe Glauco, Iago Mendes, Lucas Rufino, Paulo Markes |
+| Gerente de métricas | Responsável por realizar a estimativa (e _à posteriori_, a medição) do tamanho, custo, prazo e esforço que será demandado para desenvolver o projeto | Bruno Contessoto, Leandro Alves, Paulo Markes |
 | Avaliadora | Irá avaliar os artefatos produzidos durante o projeto, e dando um feedback para os desenvolvedores e o gerente, auxiliando na qualidade dos artefatos gerados futuramente | Milene Serrano | 
 Tabela 4 - Descrição dos _Stakeholders_
 
