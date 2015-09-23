@@ -88,9 +88,9 @@ Esse tópico apresenta uma tabela com a descrição de todos os _stakeholders_, 
 
 | Responsabilidades| Descrição| Nome|
 |:-------:|:----------------:|:------------------------------------------:|
-| Gerente de Configuração | Responsável por estabelecer como será a manutenção dos itens de configuração do projeto | Bruno Contessotto | 
 | Desenvolvedor | Quem irá desenvolver e testar o sistema proposto de acordo com as regras pré definidas | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes | 
 | Gerente de projeto | Responsável por gerenciar a equipe, analisa a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_ | Paulo Markes | 
+| Desenvolvedor de _Gamification_ | Responsável por aplicar a gamificação no Gerenciamento de Pesssoas dentro da empresa | Bruno Contessotto, Fillipe Glauco, Iago Mendes, Lucas Rufino, Paulo Markes |
 | Avaliadora | Irá avaliar os artefatos produzidos durante o projeto, e dando um feedback para os desenvolvedores e o gerente, auxiliando na qualidade dos artefatos gerados futuramente | Milene Serrano | 
 Tabela 4 - Descrição dos _Stakeholders_
 
