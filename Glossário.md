@@ -108,6 +108,8 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### P
 
+**Perfil -** Termo utilizado para referenciar um conjunto de informações de um usuário.
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### Q
@@ -131,6 +133,7 @@ Quetzal -
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### U
+**Usuário -** Termo associado a quem irá interagir com o sistema de forma direto.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -178,6 +181,12 @@ Quetzal -
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### F
+**Fluxo Alternativo -** Lista de atividades sequenciais a serem executadas caso algo ocorra diferente do previsto no Fluxo Principal.
+
+**Fluxo de Exceção -** Lista de atividades sequenciais que serão executadas caso ocorra alguma exceção prevista no Fluxo Principal ou nos Fluxos Alternativos.
+
+**Fluxo Principal -** Lista de atividades sequenciais que descrevem como a funcionalidade procederá caso tudo ocorra conforme previsto.
+
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -202,10 +211,13 @@ Quetzal -
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### L
+**Login -** O ato de ser autenticado pelo sistema, utilizando um nome de usuário e uma senha definidos no ato do cadastro.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### M
+
+**Mobile -** Refere-se a dispisitivos móveis, como celulares e _smartphones_. Ex.: Aplicações mobile são softwares desenvolvidos para dispositivos móveis.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -218,6 +230,7 @@ Quetzal -
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### P
+
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -232,6 +245,8 @@ Quetzal -
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### S
+
+**Stakeholder -** Todos os interessados e afetados pelo sistema, mas que não irão ser usuários obrigatoriamente do sistema.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
