@@ -59,6 +59,8 @@ Na disciplina de TMES será feita uma estimativa do tamanho do projeto usando CO
 |         |     | Atualizar Diagrama de Caso de Uso | Desenho | Bruno Amorim|
 |         |     | Atualizar Regras de Negócio | Desenho | João Guilherme|
 |         |     | Elaborar Especificação Suplementar | Desenho | Paulo Markes|
+|         |     | Finalizar a Planilha EP/GP | Seminários de Software| Paulo Markes| 
+|         |     | Alinhar Planilha de Desempenho c Planilha EP/GP | Seminários de Software| Paulo Markes| 
 |Elaboração|    | Elaborar Diagrama de Sequência| Desenho| Bruno Contessotto|
 |         |     | Elaborar conteúdo da página de Diagrama de Sequência| Desenho| Bruno Contessotto|
 |         |     | Corrigir Diagrama de Classes | Desenho| Bruno Contessotto|
@@ -71,11 +73,13 @@ Na disciplina de TMES será feita uma estimativa do tamanho do projeto usando CO
 |         |     | Aplicar técnica de medição COSMIC para estimar o projeto| TMES | Bruno Contessotto|
 |         |     | Aplicar técnica de medição APF para estimar o projeto| TMES | Leandro|
 |         |     | Aplicar técnica de medição UCP para estimar o projeto| TMES | Paulo Markes|
+|         |     | Preencher as tabelas detalhando todas as fases do _Gamification_| Seminários de Software| Bruno Contessotto, Iago, Lucas Rufino, Fillipe Glauco|
+|         |     | Calibrar a Planilha EP/GP | Seminários de Software| Bruno Contessotto|
 |Construção|    | Priorizar com o cliente os Casos de Uso pra iteração 2 | Desenho| Paulo Markes|
 |         |     | Desenvolver Casos de Uso priorizados | Desenho | Bruno Amorim, Bruno Contessotto, João Guilherme, Paulo Markes|
-|         |     |
-
+|         |     | Verificar tabelas de fases do _Gamification_ com o cliente| Seminários de Software| Bruno Contessotto|
+|         |     | Iniciar desenvolvimento no Funifier| Seminários de Software| Bruno Contessotto, Iago, Lucas Rufino, Fillipe Glauco, Paulo Markes|
 
 
 ## 4 - Refinamento da documentação
-
+ Tão logo seja necessárias alterações no documento, as mesmas serão realizadas e especificadas na tabela de revisão. Se for algo crítico ao desenvolvimento do projeto, elas serão descritas aqui.
