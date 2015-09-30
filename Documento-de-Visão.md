@@ -170,7 +170,7 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 | CR11 | RF15 | O sistema deverá permitir que o administrador aprove um projeto proposto|
 | CR12 | RF16 | O sistema deverá permitir que o administrador acompanhe os projetos em andamento|
 | CR13 | RF17 | O sistema deverá permitir que o administrador atualize os dados do projeto|
-| CR14 | RF16 | O sistema deverá permitir que o administrador arquive um projeto cancelado ou finalizado|
+| CR14 | RF18 | O sistema deverá permitir que o administrador arquive um projeto cancelado ou finalizado|
 Tabela 8 - Requisitos Funcionais do sistema
 
 ## 7 - Referências
