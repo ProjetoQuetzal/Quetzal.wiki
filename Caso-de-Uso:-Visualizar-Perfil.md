@@ -23,6 +23,18 @@ Estar logado no sistema.
 2. O sistema apresenta os dados do perfil do usuário selecionado.
 3. O caso de uso é encerrado.
 
+**Dados do perfil a serem visualizados**
+
+1. Nome.
+2. Sobrenome.
+3. Nome de Usuário.
+4. Matricula.
+5. Data de nascimento.
+6. Email.
+7. Telefone de contato.
+8. Endereço
+
+
 **Pós-condições:**
 
 Não há pós-condições para este caso de uso
