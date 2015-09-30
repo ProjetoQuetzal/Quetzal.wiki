@@ -24,6 +24,11 @@ Observador.
 2. O sistema apresenta os dados do projeto selecionado.
 3. O caso de uso é encerrado.
 
+**Dados da Proposta do projeto**
+
+1. nome - nome do projeto proposto.
+2. descrição - descrição do projeto proposto.
+
 **Pós-condições:**
 
 Não há pós-condições para este caso de uso
