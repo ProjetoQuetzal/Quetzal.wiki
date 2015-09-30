@@ -30,8 +30,11 @@ Membro.
 2. O administrador recebe uma mensagem informando sobre a recusa do membro.**[MSG03]**
 
 **Mensagens**
+
 **MSG 01 -** "Você foi convidado para participar da equipe do Projeto [NOME DO PROJETO]! Deseja confirmar sua participação?"
+
 **MSG 02 -** "O membro [NOME DO MEMBRO] aceitou seu convite para participar da equipe do Projeto [NOME DO PROJETO]."
+
 **MSG 03 -** "O membro [NOME DO MEMBRO] recusou seu convite para participar da equipe do Projeto [NOME DO PROJETO]."
 
 **Pós-condições:**
