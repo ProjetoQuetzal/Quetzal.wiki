@@ -40,7 +40,7 @@ Membro.
 
 **Dados da Proposta do projeto**
 
-1. nome - nome do projeto proposto.
+1. nome - nome do projeto proposto. (obrigatório)
 2. descrição - descrição do projeto proposto.
 
 **Pós-condições:**
