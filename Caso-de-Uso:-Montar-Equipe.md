@@ -1,68 +1,50 @@
-#Especificação de caso de uso - Montar equipe
+#Especificação de caso de uso - Editar Equipe
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 13/09/2015| 0.1| Criação do Documento| João Guilherme|
+|30/09/2015|0.2|Transformando o caso de uso em - Editar equipe | Bruno Contessotto Bragança Pinheiro|
 
 **Descrição:**
 
-Esse caso de uso permite ao Gerente de projetos montar uma equipe para seu projeto.
+Esse caso de uso permite ao administrador alterar informações da equipe em questão.
 	
 **Ator Principal:**
 
-Gerente de projeto.
+Administrador.
 
 **Pré-condições:**
 
-Para realizar esse caso de uso o usuário deve ter aceito o papel de gerente de algum projeto.
 
-**Fluxo Principal - Criar equipe:**
+**Fluxo Principal - Editar Equipe :**
 
-1. O usuário seleciona o projeto o qual está como gerente.
-2. O usuário seleciona a opção criar equipe.**[FA1]**
-3. O sistema apresenta uma lista com os membros da empresa e suas respectivas características.**[RN02]**
-4. O usuário seleciona os membros para projeto.**[FE1]****[RN06]****[RN07]**
-5. O usuário aciona a opção salvar.**[RN01]**
-6. O sistema salva a equipe e apresenta a mensagem de confirmação **[MSG01]**.
-7. O sistema retorna para a página do projeto.**[RN05]**
-8. O caso de uso é encerrado.
-
-**Fluxo Alternativo 1(FA1) - Alterar equipe :**
-
-1. O usuário seleciona a opção editar equipe.
-2. O sistema apresenta a lista de membros da empresa e a lista com os membros da equipe do projeto.**[RN02]**
-3. O usuário remove ou adiciona membros da equipe do projeto.**[FE2]****[RN06]****[RN07]**
-4. O usuário aciona a opção salvar.**[RN01]**
-5. O sistema salva a lista apresenta a mensagem de confirmação **[MSG02]**.
-6. O sistema retorna para a página do projeto.
-7. O caso de uso é encerrado.
+1. O administrador seleciona a opção editar equipe.
+2. O sistema apresenta os dados da equipe a serem alterados.
+3. O administrador alterar os dados necessários.
+4. O administrador aciona a opção salvar.
+5. O sistema apresenta uma mensagem de alteração de dados. **[MSG01]**.
+5. O caso de uso é encerrado.
 
 **Fluxo de Exceção 1(FE1):**
 
-1. O usuário não adicionada nenhum membro na lista da equipe de projeto e aciona a opção salvar.
-2. O sistema apresenta a mensagem **[MSG03]**.
+1. O usuário altera os dados, deixando dados obrigatórios em branco.
+2. O sistema apresenta a mensagem de erro.**[MSG02]**
 3. O sistema retorna ao passo 2 do fluxo principal.
 4. O fluxo de exceção é encerrado.
 
-**Fluxo de Exceção 1(FE2):**
-
-1. O usuário remove todos os membros da lista da equipe de projeto e aciona a opção salvar.
-2. O sistema apresenta a mensagem **[MSG03]**.
-3. O sistema retorna ao passo 2 do fluxo alternativo.
-4. O fluxo de exceção é encerrado.
+**Dados apresentados**
+1. Nome da equipe (Obrigatório)
+2. Descrição da Equipe
+3. Lista com membros da equipe para mudança de permissão (membro, observador, administrador).
 	
 **Mensagens**
 
-**MSG01** - "Sua equipe foi criada."
+**MSG01** - "Dados alterados com sucesso."
 
-**MSG02** - "Sua equipe foi alterada."
-
-**MSG03** - "A equipe deve possuir ao menos um membro da empresa."
-
-
+**MSG02** - "Campos obrigatórios em branco."
 
 
 **Pós-condições:**
 
-O sistema deve enviar uma mensagem aos membros da equipe de projeto para que estes escolham aceitar ou não entrar equipe.
+Não há pós-condições.
