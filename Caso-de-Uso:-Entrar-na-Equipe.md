@@ -21,15 +21,15 @@ Membro.
 
 1. O membro recebe um convite para participar da equipe.**[MSG01]**
 2. O membro aceita o convite para participar da equipe.**[FA01]**
-3. O sistema envia um aviso para o administrador.
-4. O administrador recebe um aviso que o membro aceitou entrar na equipe.**[MSG02]**
+3. O sistema envia um aviso para o administrador.**[MSG02]**
+4. O administrador recebe o aviso que o membro aceitou entrar na equipe.
 5. O caso de uso é encerrado.
 
 **Fluxo Alternativo 01 [FA01]- Recusar convite**
 
 1. O membro recusa o convite para participar da equipe.
-
 2. O administrador recebe uma mensagem informando sobre a recusa do membro.**[MSG03]**
+3. O fluxo alternativo é encerrado.
 
 **Mensagens**
 
