@@ -50,6 +50,8 @@ O usuário deve estar logado no sistema.
 5. Email.
 6. Telefone de contato.
 7. Endereço
+8. Nome de usuário.
+9. senha.
 
 **Pós-condições:**
 
