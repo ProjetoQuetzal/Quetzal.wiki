@@ -7,7 +7,8 @@
 | 13/09/2015| 0.2| Criação do esqueleto do documento| Paulo Markes|
 | 13/09/2015| 1.0| Elaboração do documento| Paulo Markes|
 | 24/09/2015| 1.1| Alteração no Quadro de descrição dos _stakeholders_| Paulo Markes|
-| 30/09/2015| 1.2| Atualização dos usuários do sistema| Paulo Markes| 
+| 30/09/2015| 1.2| Atualização dos usuários do sistema| Paulo Markes|
+| 30/09/2015| 2.0| Atualização das características e requisitos do sistema| Paulo Markes| 
 Tabela 1 - Histórico de Versão
 
 ***
@@ -131,15 +132,19 @@ A partir da análise das necessidades observadas no tópico 3, foi possível det
 |:-----------:|:--------------:|:---------------------------:|
 | NC01 | CR01 | Permitir a criação de um perfil |
        | CR02 | Permitir fazer parte de uma equipe |
-       | CR03 | Permitir visualizar informações do projeto (em que está inserido) |
-       | CR04 | Permitir atualizar os dados do projeto, quando necessário |
-| NC02 | CR05 | Manter os relatórios de acompanhamento de equipe |
-       | CR06 | Selecionar membros para fazer parte da equipe de desenvolvimento de um projeto específico |
-| NC03 | CR07 | Criar um projeto |
-       | CR08 | Determinar um gerente ao projeto criado |
-       | CR09 | Aprovar equipe proposta pelo gerente da equipe ligada ao projeto |
-       | CR10 | Acompanhar os projetos que estão em andamento |
-       | CR11 | Excluir projetos quando cancelados |
+       | CR03 | Permitir visualizar informações da equipe (em que está inserido) |
+| NC02 | CR04 | Permitir atualizar os dados da equipe, quando necessário |
+       | CR05 | Permitir o envio de relatórios de acompanhamento de equipe |
+       | CR06 | Permitir o arquivamento de relatórios de acompanhamento de equipe |       
+       | CR07 | Convidar membros para fazer parte da equipe de desenvolvimento de um projeto |
+| NC03 | CR08 | Criar um projeto |
+       | CR09 | Determinar uma equipe para projeto criado |
+       | CR10 | Elaborar proposta de projeto|
+       | CR11 | Aprovar Projeto |
+       | CR12 | Acompanhar os projetos que estão em andamento |
+       | CR13 | Atualizar dados do projeto |
+       | CR14 | Arquivar projetos quando cancelados ou finalizados |
+       
 Tabela 7 - Características do Sistema proposto
 
 ## 6 - Requisitos Funcionais
@@ -150,20 +155,22 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 |:-----------:|:-----------:|:-------------------------:|
 | CR01 | RF01 | O sistema deverá permitir que o membro crie um perfil no sistema |
 |      | RF02 | O sistema deverá permitir que o membro edite o seu perfil |
-|      | RF03 | O sistema deverá permitir que o membro exclua o perfil |
-| CR02 | RF04 | O sistema deverá permitir que o membro participe de uma equipe |
-| CR03 | RF05 | O sistema deverá permitir que o observador de equipe visualize as informações do projeto em que está inserido |
-| CR04 | RF06 | O sistema deverá permitir que o membro de equipe atualize as informações do projeto|
-| CR05 | RF07 | O sistema deverá permitir que o gerente crie o relatório de acompanhamento do projeto|
-|      | RF08 | O sistema deverá permitir que o gerente edite o relatório de acompanhamento do projeto|
-|      | RF09 | O sistema deverá permitir que o gerente envie o relatório de acompanhamento do projeto|
-|      | RF10 | O sistema deverá permitir que o gerente exclua o relatório de acompanhamento do projeto|
-| CR06 | RF11 | O sistema deverá permitir que o administrador selecione membros para compor a equipe que irá desenvolver o projeto|
-| CR07 | RF12 | O sistema deverá permitir que o administrador crie um projeto|
-| CR08 | RF13 | O sistema deverá permitir que o administrador selecione um gerente para o projeto|
-| CR09 | RF14 | O sistema deverá permitir que o administrador aprove o projeto proposto|
-| CR10 | RF15 | O sistema deverá permitir que o Diretor de Projetos acompanhe os projetos em andamento|
-| CR11 | RF16 | O sistema deverá permitir que o administrador arquive um projeto cancelado ou finalizado|
+|      | RF03 | O sistema deverá permitir que o membro exclua o seu perfil |
+|      | RF04 | O sistema deverá permitir que o observador visualize o perfil dos membros da equipe em que ele está inserido|
+| CR02 | RF05 | O sistema deverá permitir que o membro entre em uma equipe |
+|      | RF06 | O sistema deverá permitir que o membro saia de uma equipe |
+| CR03 | RF07 | O sistema deverá permitir que o observador de equipe visualize as informações da equipe em que está inserido |
+| CR04 | RF08 | O sistema deverá permitir que o administrador da equipe atualize as informações da equipe|
+| CR05 | RF09 | O sistema deverá permitir que o administrador envie o relatório de acompanhamento de equipe|
+| CR06 | RF10 | O sistema deverá permitir que o administrador arquive o relatório de acompanhamento de equipe|
+| CR07 | RF11 | O sistema deverá permitir que o administrador selecione membros para compor a equipe que irá desenvolver o projeto|
+| CR08 | RF12 | O sistema deverá permitir que o administrador crie um projeto|
+| CR09 | RF13 | O sistema deverá criar uma equipe para o projeto criado|
+| CR10 | RF14 | O sistema deverá permitir que o membro e/ou equipe elabore uma proposta de projeto|
+| CR11 | RF15 | O sistema deverá permitir que o administrador aprove um projeto proposto|
+| CR12 | RF16 | O sistema deverá permitir que o administrador acompanhe os projetos em andamento|
+| CR13 | RF17 | O sistema deverá permitir que o administrador atualize os dados do projeto|
+| CR14 | RF16 | O sistema deverá permitir que o administrador arquive um projeto cancelado ou finalizado|
 Tabela 8 - Requisitos Funcionais do sistema
 
 ## 7 - Referências
