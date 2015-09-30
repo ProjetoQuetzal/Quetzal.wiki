@@ -39,4 +39,5 @@ Membro.
 **MSG 03 -** "O membro **[NOME DO PROJETO]** recusou seu convite para participar da equipe do Projeto **[NOME DO PROJETO]**."
 
 **Pós-condições:**
+
 O membro é inserido à equipe.
