@@ -15,13 +15,13 @@ Membro.
 
 **Pré-condições:**
 
-1 - Estar logado no sistema.
+1. O sistema envia um convite para o membro selecioando para participar da equipe.
 
 **Fluxo Principal - Entrar na Equipe:**
 
-1. O administrador seleciona um grupo de membros para participar de uma equipe.
-2. O membro recebe um convite para participar da equipe.**[MSG01]**
-3. O membro aceita o convite para participar da equipe.**[FA01]**
+1. O membro recebe um convite para participar da equipe.**[MSG01]**
+2. O membro aceita o convite para participar da equipe.**[FA01]**
+3. O sistema envia um aviso para o administrador.
 4. O administrador recebe um aviso que o membro aceitou entrar na equipe.**[MSG02]**
 5. O caso de uso é encerrado.
 
