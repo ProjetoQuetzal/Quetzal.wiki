@@ -34,8 +34,9 @@ Administrador.
 4. O fluxo de exceção é encerrado.
 
 **Dados apresentados**
-1. Nome da equipe (Obrigatório)
-2. Descrição da Equipe
+
+1. Nome da equipe (Obrigatório).
+2. Descrição da Equipe.
 3. Lista com membros da equipe para mudança de permissão (membro, observador, administrador).
 	
 **Mensagens**
