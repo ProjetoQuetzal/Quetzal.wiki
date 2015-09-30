@@ -28,10 +28,10 @@ Estar logado no sistema.
 7. O caso de uso é encerrado.
 	
 
-**Proposta do projeto**
+**Dados da Proposta do projeto**
 
-**nome** - nome do projeto proposto.
-**descrição** - descrição do projeto proposto.
+1.**nome** - nome do projeto proposto.
+2.**descrição** - descrição do projeto proposto.
 
 **Pós-condições:**
 
