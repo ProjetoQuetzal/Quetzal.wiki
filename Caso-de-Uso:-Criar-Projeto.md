@@ -17,16 +17,16 @@ Administrador
 
 1. Estar logado no sistema.
 
-**Fluxo Principal - Criar equipe:**
+**Fluxo Principal - Criar Projeto:**
 
 1. O administrador seleciona a opção de criar um novo projeto.
 2. O sistema informa ao administrador os dados que precisam ser preenchidos.
-3. O administrador preenche os dados.
+3. O administrador preenche os dados.**[FE01]**
 4. O administrador seleciona a opção de confirmação.
 5. O sistema cria um novo projeto com os dados informados.
 6. O sistema cria uma equipe nova a partir do projeto criado.
 7. O sistema adiciona o administrador como administrador da equipe nova criada.
-8. O sistema informa ao administrador a mensagem de projeto e equipe nova criada [**MSG01**].
+8. O sistema informa ao administrador a mensagem de projeto e equipe nova criada.**[MSG01]**
 9. O caso de uso é terminado.
 
 **Fluxo de Exceção 1(FE1):**
