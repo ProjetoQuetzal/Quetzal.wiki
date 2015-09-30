@@ -21,7 +21,7 @@ Administrador.
 
 1. O administrador seleciona a opção editar equipe.
 2. O sistema apresenta os dados da equipe a serem alterados.
-3. O administrador alterar os dados necessários.
+3. O administrador alterar os dados necessários. **[FE01]**
 4. O administrador aciona a opção salvar.
 5. O sistema apresenta uma mensagem de alteração de dados. **[MSG01]**.
 5. O caso de uso é encerrado.
