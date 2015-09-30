@@ -38,6 +38,17 @@ O usuário deve estar logado no sistema.
 
 **MSG02** - "Todos os campos devem ser preenchidos."
 
+
+**Dados do formulário a serem editados**
+
+1. Nome.
+2. Sobrenome.
+3. Matricula.
+4. Data de nascimento.
+5. Email.
+6. Telefone de contato.
+7. Endereço
+
 **Pós-condições:**
 
 Não se aplica.
