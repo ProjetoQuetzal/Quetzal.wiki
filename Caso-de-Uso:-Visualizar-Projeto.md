@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Visualizar Perfil
+#Especificação de caso de uso - Visualizar Projeto.
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
