@@ -39,6 +39,7 @@ Administrador
 **Mensagens**
 
 **MSG01** - "Projeto e equipe [**nome do projeto**] foram criadas."
+
 **MSG02** - "Dados necessários não foram preenchidos."
 
 **Pós-condições:**
