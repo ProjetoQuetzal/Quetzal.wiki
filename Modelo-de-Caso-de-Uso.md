@@ -11,14 +11,8 @@
 
 ## 2 - Diagrama de Caso de Uso
 
-![Diagrama de Caso de Uso](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/Diagrama_UC_2.png)
+![Diagrama de Caso de Uso](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/Diagrama_UC-2.png)
 ## 3 - Descrição dos Casos de Uso
-
-* [Especificação de caso de uso - Montar Equipe]
-(https://github.com/ProjetoQuetzal/Quetzal/wiki/Modelo-de-Caso-de-Uso--Manter-Equipe)
-
-* [Especificação de caso de uso - Manter Perfil]
-(https://github.com/ShutUpPaulo/Quetzal/wiki/Modelo-de-Caso-de-Uso---Manter-Perfil)
 
 ## 4 - Descrição dos Atores
 
