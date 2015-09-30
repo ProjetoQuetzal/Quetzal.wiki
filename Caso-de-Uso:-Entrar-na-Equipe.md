@@ -26,7 +26,9 @@ Membro.
 5. O caso de uso é encerrado.
 
 **Fluxo Alternativo 01 [FA01]- Recusar convite**
+
 1. O membro recusa o convite para participar da equipe.
+
 2. O administrador recebe uma mensagem informando sobre a recusa do membro.**[MSG03]**
 
 **Mensagens**
