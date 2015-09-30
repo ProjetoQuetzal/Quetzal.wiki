@@ -24,6 +24,12 @@ Observador.
 2. O sistema apresenta os dados da equipe selecionada.
 3. O caso de uso é encerrado.
 
+**Dados apresentados**
+
+1. Nome da equipe.
+2. Descrição da Equipe.
+3. Lista com membros da equipe e suas permissões (membro, observador, administrador).
+
 **Pós-condições:**
 
 Não há pós-condições para este caso de uso
