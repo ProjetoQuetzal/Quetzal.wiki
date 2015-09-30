@@ -6,7 +6,8 @@
 | 11/09/2015| 0.1| Criação do Documento| Paulo Markes|
 | 13/09/2015| 0.2| Criação do esqueleto do documento| Paulo Markes|
 | 13/09/2015| 1.0| Elaboração do documento| Paulo Markes|
-| 13/09/2015| 1.1| Alteração no Quadro de descrição dos _stakeholders_| Paulo Markes|
+| 24/09/2015| 1.1| Alteração no Quadro de descrição dos _stakeholders_| Paulo Markes|
+| 30/09/2015| 1.2| Atualização dos usuários do sistema| Paulo Markes| 
 Tabela 1 - Histórico de Versão
 
 ***
@@ -102,10 +103,9 @@ A tabela abaixo determina as principais responsabilidades de cada usuário além
 
 | Nome| Descrição| Responsabilidades|
 |:-------:|:----------------:|:------------------------------------------:|
-| Membro | Usuário que possui uma conta no sistema e tem acesso apenas à funcionalidades básicas | criar cadastro, editar dados do cadastro, excluir conta, aceitar fazer parte de uma equipe| 
-| Membro de Equipe |Usuário que está inserido dentro da equipe de um projeto, tem acesso à todas as funcionalidades do Membro comum e tem algumas a mais |atualizar informações do projeto, ver projeto inserido | 
-| Gerente de projeto | Responsável por gerenciar a equipe, assegurar a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_, tem acesso às funcionalidades dos demais usuários acima mencionados | selecionar membros do projeto, gerar relatório, editar relatório, enviar relatório, excluir relatório | 
-| Diretor de Projetos |Irá gerenciar todos os projetos, garantindo um feedback sempre que possível do desempenho de cada equipe dentro do projeto na qual está inserida | criar projeto, selecionar gerente, ver projetos, aprovar membros dos projetos, excluir projeto | 
+| Membro | Usuário que possui uma conta no sistema e tem acesso apenas à funcionalidades básicas | criar perfil, editar dados do perfil, excluir perfil, aceitar fazer parte de uma equipe, propor e atualizar projeto| 
+| Administrador | Responsável por gerenciar a equipe, gerenciar projetos, assegurar a qualidade dos artefatos elaborados e realiza a integração entre todos os _stakeholders_, garantindo um feedback sempre que possível do desempenho de cada equipe dentro do projeto na qual está inserida, tem ainda acesso às funcionalidades dos demais usuários acima mencionados,  | criar projeto, arquivar projeto, aceitar projeto, selecionar membros do para a equipe, enviar relatório, arquivar relatório e atualizar a equipe | 
+| Observador | Poderá visualizar o projeto e a equipe do projeto em que está inserido| ver projeto, ver perfil e ver equipe| 
 Tabela 5 - Resumo dos usuários
 
 ### 3.3 - Principais necessidades dos usuários e envolvidos
@@ -115,8 +115,8 @@ Nessa seção será apresentado na Tabela 6 as necessidades dos usuários identi
 | Identificador | Necessidade | Soluções Propostas |
 |:------:|:----------------:|:--------------------------:|
 | NC01 | Visualizar equipe em que está inserido | Um sistema onde o usuário possa aceitar fazer parte de uma equipe e possa ver em que equipe está inserido |
-| NC02 | Gerenciar equipe | Um sistema que permita analisar uma equipe envolvida com um projeto e elaborar relatórios com o desempenho de cada um na equipe|
-| NC03 | Gerenciar projetos | Um sistema onde é possível criar novos projetos e acompanhar o andamento dos projetos existentes|
+| NC02 | Gerenciar equipe | Um sistema que permita analisar uma equipe envolvida com um projeto e enviar relatórios com o desempenho de cada membro da equipe|
+| NC03 | Gerenciar projetos | Um sistema onde é possível criar e/ou propor novos projetos e acompanhar o andamento dos projetos existentes|
 Tabela 6 - Necessidades dos envolvidos
 
 ## 4 - Visão Geral do Produto
@@ -129,7 +129,7 @@ A partir da análise das necessidades observadas no tópico 3, foi possível det
 
 | Identificador de Necessidades | Identificador das Características | Descrição |
 |:-----------:|:--------------:|:---------------------------:|
-| NC01 | CR01 | Permitir a criação de um cadastro |
+| NC01 | CR01 | Permitir a criação de um perfil |
        | CR02 | Permitir fazer parte de uma equipe |
        | CR03 | Permitir visualizar informações do projeto (em que está inserido) |
        | CR04 | Permitir atualizar os dados do projeto, quando necessário |
@@ -148,22 +148,22 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 
 | Identificador da Característica | Identificador dos Requisitos | Descrição |
 |:-----------:|:-----------:|:-------------------------:|
-| CR01 | RF01 | O sistema deverá permitir que o membro crie um cadastro |
-|      | RF02 | O sistema deverá permitir que o membro edite o seu cadastro |
-|      | RF03 | O sistema deverá permitir que o membro exclua o cadastro |
+| CR01 | RF01 | O sistema deverá permitir que o membro crie um perfil no sistema |
+|      | RF02 | O sistema deverá permitir que o membro edite o seu perfil |
+|      | RF03 | O sistema deverá permitir que o membro exclua o perfil |
 | CR02 | RF04 | O sistema deverá permitir que o membro participe de uma equipe |
-| CR03 | RF05 | O sistema deverá permitir que o membro de equipe visualize as informações do projeto em que está inserido |
-| CR04 | RF06 | O sistema deverá permitir que o membro de equipe atualize as informações do projeto |
-| CR05 | RF07 | O sistema deverá permitir que o gerente crie o relatório de acompanhamento do projeto |
-|      | RF08 | O sistema deverá permitir que o gerente edite o relatório de acompanhamento do projeto |
-|      | RF09 | O sistema deverá permitir que o gerente envie o relatório de acompanhamento do projeto |
-|      | RF10 | O sistema deverá permitir que o gerente exclua o relatório de acompanhamento do projeto |
-| CR06 | RF11 | O sistema deverá permitir que o gerente selecione membros para compor a equipe que irá desenvolver o projeto |
-| CR07 | RF12 | O sistema deverá permitir que o Diretor de Projetos crie um projeto |
-| CR08 | RF13 | O sistema deverá permitir que o Diretor de Projetos selecione um gerente para o projeto |
-| CR09 | RF14 | O sistema deverá permitir que o Diretor de Projetos aprove a equipe proposta pelo gerente da equipe ligado ao projeto |
-| CR10 | RF15 | O sistema deverá permitir que o Diretor de Projetos acompanhe os projetos em andamento |
-| CR11 | RF16 | O sistema deverá permitir que o Diretor de Projetos exclua um projeto cancelado |
+| CR03 | RF05 | O sistema deverá permitir que o observador de equipe visualize as informações do projeto em que está inserido |
+| CR04 | RF06 | O sistema deverá permitir que o membro de equipe atualize as informações do projeto|
+| CR05 | RF07 | O sistema deverá permitir que o gerente crie o relatório de acompanhamento do projeto|
+|      | RF08 | O sistema deverá permitir que o gerente edite o relatório de acompanhamento do projeto|
+|      | RF09 | O sistema deverá permitir que o gerente envie o relatório de acompanhamento do projeto|
+|      | RF10 | O sistema deverá permitir que o gerente exclua o relatório de acompanhamento do projeto|
+| CR06 | RF11 | O sistema deverá permitir que o administrador selecione membros para compor a equipe que irá desenvolver o projeto|
+| CR07 | RF12 | O sistema deverá permitir que o administrador crie um projeto|
+| CR08 | RF13 | O sistema deverá permitir que o administrador selecione um gerente para o projeto|
+| CR09 | RF14 | O sistema deverá permitir que o administrador aprove o projeto proposto|
+| CR10 | RF15 | O sistema deverá permitir que o Diretor de Projetos acompanhe os projetos em andamento|
+| CR11 | RF16 | O sistema deverá permitir que o administrador arquive um projeto cancelado ou finalizado|
 Tabela 8 - Requisitos Funcionais do sistema
 
 ## 7 - Referências
