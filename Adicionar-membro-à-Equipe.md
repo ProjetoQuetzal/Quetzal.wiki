@@ -29,4 +29,5 @@ Administrador.
 **MSG 01 -** "Você foi convidado para participar da equipe do Projeto **[NOME DO PROJETO]**! Deseja confirmar sua participação?"
 
 **Pós-condições:**
+
 Não há pós-condições para este caso de uso.
