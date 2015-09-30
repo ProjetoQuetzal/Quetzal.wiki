@@ -20,7 +20,7 @@ Membro.
 **Fluxo Principal - Sair da Equipe:**
 
 1. O membro solicita sair da equipe.
-2. O sistema envia um aviso para o administrador.**[MSG02]**
+2. O sistema envia um aviso para o administrador.**[MSG01]**
 3. O administrador recebe o aviso que o membro saiu da equipe.
 4. O caso de uso é encerrado.
 
