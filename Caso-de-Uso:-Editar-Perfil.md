@@ -43,11 +43,13 @@ O usuário deve estar logado no sistema.
 
 1. Nome.
 2. Sobrenome.
-3. Matricula.
-4. Data de nascimento.
-5. Email.
-6. Telefone de contato.
-7. Endereço
+3. Nome de Usuário.
+4. Senha.
+5. Matricula.
+6. Data de nascimento.
+7. Email.
+8. Telefone de contato.
+9. Endereço
 
 **Pós-condições:**
 
