@@ -38,6 +38,17 @@ Não há pré-condições para realizar este caso de uso.
 
 **MSG02** - "Todos os campos devem ser preenchidos."
 
+
+**Dados do formulário**
+
+1. Nome.
+2. Sobrenome.
+3. Matricula.
+4. Data de nascimento.
+5. Email.
+6. Telefone de contato.
+7. Endereço
+
 **Pós-condições:**
 
 O sistema deve enviar um e-mail ao membro para que ele confirme seu cadastro.
