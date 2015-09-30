@@ -40,6 +40,17 @@ O usuário deve estar logado no sistema.
 
 **MSG03** - "Seu perfil faz parte de uma equipe de projeto e não pode ser excluído."
 
+
+**Dados do membro a serem excluídos**
+
+1. Nome.
+2. Sobrenome.
+3. Matricula.
+4. Data de nascimento.
+5. Email.
+6. Telefone de contato.
+7. Endereço
+
 **Pós-condições:**
 
 Não se aplica.
