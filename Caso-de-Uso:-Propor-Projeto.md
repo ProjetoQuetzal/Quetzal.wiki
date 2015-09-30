@@ -30,8 +30,8 @@ Estar logado no sistema.
 
 **Dados da Proposta do projeto**
 
-1. **nome** - nome do projeto proposto.
-2. **descrição** - descrição do projeto proposto.
+1. nome - nome do projeto proposto.
+2. descrição - descrição do projeto proposto.
 
 **Pós-condições:**
 
