@@ -11,7 +11,7 @@ Esse caso de uso permite um membro da empresa propor a criação de um projeto.
 	
 **Ator Principal:**
 
-Membro da empresa.
+Membro.
 
 **Pré-condições:**
 
