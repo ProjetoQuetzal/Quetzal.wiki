@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Excluir Projeto
+#Especificação de caso de uso - Arquivar Projeto
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
