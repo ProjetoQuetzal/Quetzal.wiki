@@ -24,7 +24,7 @@ Membro.
 1. O membro acessa as equipes em que está inserido.
 2. O sistema apresenta a lista de equipes que este está inserido.
 3. O membro acessa a funcionalidade para sair da equipe na equipe que deseja sair.
-4. O sistema apresenta a mensagem**[MSG01]**.
+4. O sistema apresenta a mensagem **[MSG01]**.
 5. O membro confirma a solicitação.**[FA01]**
 6. O sistema apresenta a mensagem **[MSG02]**, envia a solicitação ao administrador e retorna para lista de equipes.
 7. O caso de uso é encerrado.
