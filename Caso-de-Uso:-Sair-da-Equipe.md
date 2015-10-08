@@ -35,8 +35,8 @@ Membro.
 
 **Mensagens**
 
-**MSG 01 -** "Deseja enviar uma solicitação ao administrador para sair desta equipe?**."
-**MSG 02 -** "Solicitação enviada!."
+**MSG 01 -** "Deseja enviar uma solicitação ao administrador para sair desta equipe?"
+**MSG 02 -** "Solicitação enviada!"
 
 **Pós-condições:**
 Não se aplica.
