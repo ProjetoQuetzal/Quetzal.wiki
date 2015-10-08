@@ -4,7 +4,7 @@
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 29/09/2015| 0.1| Criação do Documento| Paulo Markes|
-| 29/09/2015| 0.1| Edição do Documento| Paulo Markes|
+| 29/09/2015| 0.1| Edição do Documento| João Guilherme|
 
 **Descrição:**
 
