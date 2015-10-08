@@ -30,6 +30,7 @@ Membro.
 7. O caso de uso é encerrado.
 
 **Fluxo Alternativo 01 - FA01**
+
 1. O membro cancela a solicitação.
 2. O sistema retorna para a lista de equipes.
 
