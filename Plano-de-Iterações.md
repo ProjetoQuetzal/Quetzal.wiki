@@ -23,11 +23,11 @@ Alguns documentos que estavam ausentes durante a primeira iteração serão dese
 
 Outros artefatos serão Refinados e/ou elaborados durante a Iteração 2, prevista para ter o seu término no dia 09 de outubro. Os artefatos listados abaixo serão divididos de acordo com as disciplinas a qual estão relacionadas. Os responsáveis por executar cada uma das tarefas será definido no cronograma.
 
-1. **TMES**
+1 - **TMES**
 
 Na disciplina de TMES será feita uma estimativa do tamanho do projeto usando COSMIC, UCP e APF.
 
-2. **Desenho** 
+2 - **Desenho** 
 
 - Atualizar Diagrama de Caso de Uso;
 - Descrever Casos de Uso;
@@ -38,7 +38,7 @@ Na disciplina de TMES será feita uma estimativa do tamanho do projeto usando CO
 - Priorizar Casos de Uso pra Iteração 2;
 - Desenvolver Casos de Uso priorizados;
 
-3. **Seminários de Software**
+3 - **Seminários de Software**
 
 - Finalizar Planilha EP/GP
 - Alinhar Planilha de Desempenho c Planilha EP/GP;
