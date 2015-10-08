@@ -4,7 +4,7 @@
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 29/09/2015| 0.1| Criação do Documento| Paulo Markes|
-| 29/09/2015| 0.1| Edição do Documento| João Guilherme|
+| 29/09/2015| 0.2| Edição do Documento| João Guilherme|
 
 **Descrição:**
 
@@ -29,14 +29,14 @@ Membro.
 6. O sistema apresenta a mensagem **[MSG02]**, envia a solicitação ao administrador e retorna para lista de equipes.
 7. O caso de uso é encerrado.
 
-**Fluxo Alternatio 01 - FA01**
+**Fluxo Alternativo 01 - FA01**
 1. O membro cancela a solicitação.
 2. O sistema retorna para a lista de equipes.
 
 **Mensagens**
 
 **MSG 01 -** "Deseja enviar uma solicitação ao administrador para sair desta equipe?**."
-**MSG 02 -** "Solicitação enviada!**."
+**MSG 02 -** "Solicitação enviada!."
 
 **Pós-condições:**
 Não se aplica.
