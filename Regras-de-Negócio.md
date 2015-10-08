@@ -2,6 +2,7 @@
 | Data| Versão| Descrição| Autor|
 |:---:|:-----:|:--------:|:----:|
 | 13/09/2015| 0.1| Criação do Documento| João Guilherme|
+| 08/10/2015| 0.1| Atualização e adição de regras de negócio| João Guilherme|
 
 **Descrição:**
 
@@ -12,9 +13,14 @@ Documento contendo as regras de negócios levantas.
 | 01| Para salvar ou editar uma equipe o gerente deve ter ao menos um membro adicionado na lista de membros de projeto.| 
 | 02| Deve ser possível que o usuário pesquise por um membro da empresa pelo nome e habilidade em ambas as listas.|
 | 03| Para salvar a criação ou edição de um perfil todos os campos devem estar preenchidos.|
-| 04| Um membro que esteja dentro de uma equipe de projeto não pode excluir seu perfil.|
-| 05| Só pode haver uma equipe por projeto, sendo assim após a criação da equipe de projeto a funcionalidade de criar equipe deve ser substituída pela funcionalidade de editar equipe.|
+| 04| Um membro só pode excluir o seu perfil se não estiver em nenhuma equipe.|
+| 05| Podem haver várias equipes por projeto, sendo assim após a criação de uma equipe de projeto a funcionalidade para editar esta equipe deve estar disponível para o administrador.|
 | 06| Deve ser possível selecionar vários itens na lista de membros da empresa e adicioná-los na lista de membros da equipe de projeto.|
 | 07| Deve ser possível selecionar vários itens na lista de membros da equipe de projeto e removê-los.|
+| 08| Caso um membro esteja em uma equipe e quer sair, ele deve enviar uma solicitação ao administrador.|
+| 09| Podem haver equipes dentro de equipes, logo deve estar disponível a funcionalidade de criar equipe ao lado de todas as equipes já criadas.|
+| 10| Podem haver equipes dentro de equipes(equipes-filha dentro de equipes-mãe), logo deve estar disponível a funcionalidade de criar equipe ao lado de todas as equipes já criadas.|
+| 11| Uma equipe-filha só pode conter os membros presentes na equipe-mãe.|
+| 12| Uma equipe-filha não pode conter outra equipe-filha.|
 
  
