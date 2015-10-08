@@ -19,8 +19,8 @@ Documento contendo as regras de negócios levantas.
 | 07| Deve ser possível selecionar vários itens na lista de membros da equipe de projeto e removê-los.|
 | 08| Caso um membro esteja em uma equipe e quer sair, ele deve enviar uma solicitação ao administrador.|
 | 09| Podem haver equipes dentro de equipes, logo deve estar disponível a funcionalidade de criar equipe ao lado de todas as equipes já criadas.|
-| 10| Podem haver equipes dentro de equipes(equipes-filha dentro de equipes-mãe), logo deve estar disponível a funcionalidade de criar equipe ao lado de todas as equipes já criadas.|
-| 11| Uma equipe-filha só pode conter os membros presentes na equipe-mãe.|
-| 12| Uma equipe-filha não pode conter outra equipe-filha.|
+| 10| Podem haver equipes dentro de equipes(subequipes dentro de equipes), logo deve estar disponível a funcionalidade de criar equipe ao lado de todas as equipes já criadas.|
+| 11| Uma subequipe só pode conter os membros presentes na equipe.|
+| 12| Uma subequipe não pode conter outra subequipe.|
 
  
