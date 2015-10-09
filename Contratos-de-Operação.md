@@ -20,4 +20,7 @@
 * [adicionarMembro()]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---adicionarMembro)
 
+* [entrarNaEquipe()]
+(https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---entrarNaEquipe)
+
 ## 4 - Referências
