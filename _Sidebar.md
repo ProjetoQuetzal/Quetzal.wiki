@@ -10,7 +10,6 @@
 
 ###### Fase de Elaboração
 
-* [Diagrama de Sequência de Sistema] (Diagrama-de-Sequência-de-Sistema)
 * [Contrato de Operação] (Contratos-de-Operação)
 * [Modelo de Domínio] (Modelo-de-Domínio)
 * [Especificações dos Casos de Uso] (Especificações-dos-Casos-de-Uso)
