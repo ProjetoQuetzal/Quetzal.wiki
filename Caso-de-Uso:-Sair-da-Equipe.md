@@ -33,6 +33,7 @@ Membro.
 
 1. O membro cancela a solicitação.
 2. O sistema retorna para a lista de equipes.
+3. O fluxo alternativo é encerrado.
 
 **Mensagens**
 
