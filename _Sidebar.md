@@ -1,4 +1,4 @@
-* **[Home]** (Home)
+* [Home] (Home)
 
 ###### Fase de Concepção
 * [Diagrama de Classes] (Diagrama-de-Classe)
@@ -11,7 +11,8 @@
 ###### Fase de Elaboração
 
 * [Modelo de Domínio] (Modelo-de-Domínio)
-* **Especificações dos Casos de Uso**
+
+ **Especificações dos Casos de Uso**
 
 01. [Aceitar Projeto] (https://github.com/ProjetoQuetzal/Quetzal/wiki/Caso-de-Uso:-Aceitar-Projeto)
 
