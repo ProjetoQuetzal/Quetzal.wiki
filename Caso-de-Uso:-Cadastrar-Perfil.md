@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Criar Perfil
+#Especificação de caso de uso - Cadastrar Perfil
 
 ##Histórico de Versão
 | Data| Versão| Descrição| Autor|
@@ -17,7 +17,7 @@ Membro da empresa.
 
 Não há pré-condições para realizar este caso de uso.
 
-**Fluxo Principal - Criar perfil:**
+**Fluxo Principal - Cadastrar perfil:**
 
 1. O usuário seleciona a opção para criar um perfil.
 2. O sistema apresenta o formulário para cadastro de perfil.
