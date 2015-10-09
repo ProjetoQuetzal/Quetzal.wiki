@@ -23,4 +23,7 @@
 * [entrarNaEquipe()]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---entrarNaEquipe)
 
+* [sairDaEquipe()]
+(https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---sairDaEquipe)
+
 ## 4 - Referências
