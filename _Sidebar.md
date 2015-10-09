@@ -7,6 +7,7 @@
 * [Glossário] (Glossário)
 * [Plano de Iteração] (Plano-de-Iterações)
 * [Regras de Negócio] (Regras-de-Negócio)
+* [Documento de Arquitetura] (Documento-de-Arquitetura)
 
 ###### Fase de Elaboração
 
