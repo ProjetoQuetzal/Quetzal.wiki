@@ -1,0 +1,37 @@
+## 1 Introdução
+   O documento de especificação suplementar é o responsável por englobar as características de um software que não estão inclusas no documento de caso de uso ou no documento de visão. Este documento, então, apresentará características não associadas às funcionalidades do software.
+   Após a leitura deste documento, o leitor deverá ser capaz de compreender todo o funcionamento do sistema quando se pensa em Requisitos Não Funcionais. Requisitos estes que são apresentados pela sigla FURPS.
+
+### 1.1 Escopo
+   Este documento é referente à segunda Iteração do projeto Quetzal, e está relacionado aos casos de uso listados na wiki do projeto.
+
+### 1.2 Visão Geral
+   O documento a seguir está organizado em cinco sessões representando cada um dos aspectos ao qual o documento irá tratar.
+
+#### Comportamento
+   Nesta sessão serão tratados comportamentos que o sistema deve ter que não são exclusivos a um caso de uso.
+
+#### Usabilidade
+   Esta sessão tratará de requisitos específicos a usabilidade do sistema, aplicando métricas para que os mesmos possam ser medidos e validados.
+
+#### Confiabilidade
+   Esta sessão será responsável por expor as qualidades referentes ao desempenho do sistema, tanto em relação a tempo de execução quanto em relação ao número de consultas por operação.
+
+#### Questões de dimensionamento
+   Na última sessão documento serão descritas as expectativas futuras de crescimento do projeto, assim como riscos e questões a serem observadas e cuidadas.
+
+## 2 Usabilidade
+   Usabilidade de um sistema de software se refere a facilidade na qual um usuário irá interagir com o mesmo. Esta facilidade é o que garante a eficiência no uso do sistema por um usuário leigo, ou seja, que nunca utilizou o sistema do projeto Quetzal. Existem muitas formas de maximizar a Usabilidade do sistema, tais como apresentar opção de treinamento, opção de ajuda, disposição dos itens de forma a facilitar o reconhecimento do usuário e etc.
+   
+   Para o projeto Quetzal serão usadas as métricas de necessidade de treinamento, acessibilidade e quantidade de cliques.
+
+   -Necessidade de treinamento
+
+O sistema será desenvolvido para que nenhum usuário necessite de treinamento para utilizá-lo, tendo todas as suas funcionalidades em fácil acesso e auto-explicativas, para que assim o usuário se sinta confortável em utilizar o software numa frequência regular.
+
+-Acessibilidade
+
+
+
+
+
