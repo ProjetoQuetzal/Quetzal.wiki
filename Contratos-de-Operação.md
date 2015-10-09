@@ -12,6 +12,15 @@
 * [cadastrarPerfil()]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Diagrama-de-Sequência---cadastrarPerfil)
 
+* [adicionarMembro()]
+(https://github.com/ShutUpPaulo/Quetzal/wiki/Diagrama-de-Sequência---adicionarMembro)
+
+* [entrarNaEquipe()]
+(https://github.com/ShutUpPaulo/Quetzal/wiki/Diagrama-de-Sequência---entrarNaEquipe)
+
+* [sairDaEquipe()]
+(https://github.com/ShutUpPaulo/Quetzal/wiki/Diagrama-de-Sequência---sairDaEquipe)
+
 ## 3 - Contrato de Operações do Sistema
 
 * [cadastrarPerfil()]
