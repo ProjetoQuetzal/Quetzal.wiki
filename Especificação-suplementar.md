@@ -51,6 +51,14 @@ Nesta parte iremos separar o tempo de resposta em tempo médio e tempo máximo, 
 
 Tempo de reposta médio entre as transações do sistema deverá ser de 0,5 segundos, enquanto o tempo máximo para uma transação não deve ser superior a 1 segundo.
 
+-Número de acessos simultâneos
+
+O sistema deve ser capaz de suportar inicialmente 500 acessos simultâneos, valor este que após os testes de estress ocorrem pode ser aumentado.
+
+## 5 Questões de dimensionamento
+
+A possibilidade de ampliação do projeto não é possível ser mapeada, devido a isso o sistema deve ser desenvolvido de forma que permita a criação de novos pacotes e plugins para as novas funcionalidades sem ter que ser editada a parte original do software, permitindo assim inclusive auxílio externo a equipe de desenvolvimento.
+
 
 
 
