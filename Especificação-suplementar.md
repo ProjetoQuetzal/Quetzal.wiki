@@ -1,3 +1,9 @@
+### Histórico de Versão
+
+| Data| Versão| Descrição| Autor|
+|:---:|:-----:|:--------:|:----:|
+| 08/10/2015| 0.1| Criação do documento| João Guilherme|
+
 ## 1 Introdução
    O documento de especificação suplementar é o responsável por englobar as características de um software que não estão inclusas no documento de caso de uso ou no documento de visão. Este documento, então, apresentará características não associadas às funcionalidades do software.
    Após a leitura deste documento, o leitor deverá ser capaz de compreender todo o funcionamento do sistema quando se pensa em Requisitos Não Funcionais. Requisitos estes que são apresentados pela sigla FURPS.
