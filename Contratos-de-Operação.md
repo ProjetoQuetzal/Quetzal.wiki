@@ -17,7 +17,7 @@
 * [excluirPerfil()]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---excluirPerfil)
 
-* [adicionarMebro()]
+* [adicionarMembro()]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---adicionarMembro)
 
 ## 4 - Referências
