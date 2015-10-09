@@ -11,4 +11,7 @@
 
 ## 3 - Contrato de Operações do Sistema
 
+* [cadastrarPerfil()]
+(https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---cadastrarPerfil)
+
 ## 4 - Referências
