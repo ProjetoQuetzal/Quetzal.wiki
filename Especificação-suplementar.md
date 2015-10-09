@@ -25,11 +25,31 @@
    
    Para o projeto Quetzal serão usadas as métricas de necessidade de treinamento, acessibilidade e quantidade de cliques.
 
-   -Necessidade de treinamento
+-Necessidade de treinamento
 
 O sistema será desenvolvido para que nenhum usuário necessite de treinamento para utilizá-lo, tendo todas as suas funcionalidades em fácil acesso e auto-explicativas, para que assim o usuário se sinta confortável em utilizar o software numa frequência regular.
 
--Acessibilidade
+-Quantidade de cliques
+
+Para que o usuário possa utilizar uma das funcionalidades do sistema, não deve ser necessário utilizar mais de 5 cliques a partir da tela inicial.
+
+## 3 Confiabilidade
+
+A confiabilidade de um software pode ser medida desde quanto tempo o mesmo ficará disponível até a veracidade de suas informações. Outra forma de observar a confiabilidade do sistema é medindo o espaço de tempo entre um bug e outro durante o funcionamento do sistema.
+Para o projeto Quetzal serão utilizadas a métrica de tempo de disponibilidade.
+
+-Tempo de disponibilidade
+
+O sistema deve estar disponível por no mínimo 95,00% do tempo, gerando assim a confiança no usuário de que sempre poderá contar com a ferramenta.
+
+## 4 Desempenho
+O desempenho de um software pode ser medido por diversas métricas, para o projeto Quetzal serão utilizadas as métricas de tempo de resposta de uma transação e capacidade de acessos simultâneos.
+
+-Tempo de resposta
+
+Nesta parte iremos separar o tempo de resposta em tempo médio e tempo máximo, para que assim possamos ter um referencial bem definido na hora de fazer a verificação e validação do sistema.
+
+Tempo de reposta médio entre as transações do sistema deverá ser de 0,5 segundos, enquanto o tempo máximo para uma transação não deve ser superior a 1 segundo.
 
 
 
