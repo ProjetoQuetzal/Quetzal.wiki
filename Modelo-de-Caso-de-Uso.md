@@ -24,4 +24,4 @@ A descrição dos Casos de Uso estão contidas no menu lateral direito da Wiki. 
 
 ## 4 - Descrição dos Atores
 
-A descrição dos atores está contida no Documento de Visão na seção [descrição dos usuários] (https://github.com/ProjetoQuetzal/Quetzal/wiki/Documento-de-Visão#32---descrição-dos-usuários)
+A descrição dos atores está contida no Documento de Visão na seção [descrição dos usuários].(https://github.com/ProjetoQuetzal/Quetzal/wiki/Documento-de-Visão#32---descrição-dos-usuários)
