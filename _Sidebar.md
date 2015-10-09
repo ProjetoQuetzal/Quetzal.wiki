@@ -13,3 +13,5 @@
 * [Contrato de Operação] (Contratos-de-Operação)
 * [Modelo de Domínio] (Modelo-de-Domínio)
 * [Especificações dos Casos de Uso] (Especificações-dos-Casos-de-Uso)
+* [Especificação suplementar] (Especificação suplementar)
+* [Documento de Arquitetura] (Documento-de-Arquitetura)
