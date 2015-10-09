@@ -9,6 +9,9 @@
 
 ## 2 - Diagrama de Sequência
 
+* [cadastrarPerfil()]
+(https://github.com/ShutUpPaulo/Quetzal/wiki/Diagrama-de-Sequência---cadastrarPerfil)
+
 ## 3 - Contrato de Operações do Sistema
 
 * [cadastrarPerfil()]
