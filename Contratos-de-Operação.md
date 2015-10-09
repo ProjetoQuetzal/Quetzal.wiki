@@ -14,13 +14,7 @@
 * [cadastrarPerfil()]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---cadastrarPerfil)
 
-* [editarPerfil()]
-(https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---editarPerfil)
-
 * [excluirPerfil()]
 (https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---excluirPerfil)
-
-* [visualizarPerfil()]
-(https://github.com/ShutUpPaulo/Quetzal/wiki/Contratos-de-Operação---visualizarPerfil)
 
 ## 4 - Referências
