@@ -4,6 +4,7 @@
 |:---:|:-----:|:--------:|:----:|
 | 13/09/2015| 0.1| Criação do Documento| Paulo Markes|
 | 27/09/2015| 0.2| Inserção do Cronograma pra Iteração 2| Paulo Markes|
+| 21/10/2015| 0.3| Inserção da Iteração 3 | Paulo Markes|
 ***
 
 ## 1 - Introdução
@@ -47,6 +48,12 @@ Na disciplina de TMES será feita uma estimativa do tamanho do projeto usando CO
 - Iniciar desenvolvimento no Funifier;
 - Ajustar protótipo do Funifier;
 
+### Iteração 3
+
+Foi observado durante a iteração 2 que manter um cronograma na Wiki não seria a melhor opção, pois nem todos os membros achavam prático e intuitivo o suficiente. Dessa forma, a partir da iteração 3 em diante, as atividades serão coordenadas por meio do Waffle.io, uma ferramenta externa que faz conexão com o Github, abrindo, editando e fechando issues de forma autommática. Isso facilita o gerenciamento da equipe também para ter uma visão geral de quem está desenvolvendo o que dentro do projeto. O link para o cronograma do Quetzal: https://waffle.io/ProjetoQuetzal/Quetzal
+
+Posteriormente, para critério de avaliação própria do grupo, um checklist poderá ser realizado para informar quem executou cada uma das atividades propostas.
+
 ## 3 - Cronograma
 
 | Fase| Iteração| Atividade| Disciplina Relacionada| Responsável|
@@ -80,6 +87,6 @@ Na disciplina de TMES será feita uma estimativa do tamanho do projeto usando CO
 |         |     | Verificar tabelas de fases do _Gamification_ com o cliente| Seminários de Software| Bruno Contessotto|
 |         |     | Iniciar desenvolvimento no Funifier| Seminários de Software| Bruno Contessotto, Iago, Lucas Rufino, Fillipe Glauco, Paulo Markes|
 
-
+###
 ## 4 - Refinamento da documentação
  Tão logo seja necessárias alterações no documento, as mesmas serão realizadas e especificadas na tabela de revisão. Se for algo crítico ao desenvolvimento do projeto, elas serão descritas aqui.
