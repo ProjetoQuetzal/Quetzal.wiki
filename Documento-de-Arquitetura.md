@@ -46,7 +46,7 @@
    O observador/membro poderá visualizar os projetos que foram propostos por ele.
 
 #### Excluir projeto proposto
-   O observador/membro poderá excluir um projeto que ele propôs desde que ele não esteja sido aceito pelo administrador, caso esteja sido aceito somente o administrador poderá excluí-lo.
+   O observador/membro poderá excluir um projeto que ele propôs desde que ele não esteja com o status aceito pelo administrador, caso esteja sido aceito ele já é um projeto de fato e somente o administrador poderá excluí-lo.
 
 #### Entrar na equipe
    O observador/membro poderá entrar em uma equipe de projeto.
@@ -75,11 +75,38 @@
 #### Criar equipe
    O administrador poderá criar uma equipe dentro de um projeto ou uma subequipe dentro de uma equipe.
 
-#### Criar equipe
+#### Editar equipe
    O administrador poderá editar uma equipe dentro de um projeto ou uma subequipe dentro de uma equipe.
 
 #### Avaliar solicitação de um membro
    O administrador poderá avaliar uma solicitação para sair de uma equipe que foi proposta por um membro e decidir se aceita ou recusa o mesma.
 
+### 3.2 Realização dos Casos de Uso:
 
+#### Excluir Perfil
+   1. A requisição é feita para a aplicação;
+
+   2. A requisição é roteada para a controller correspondente;
+
+   3. A controller interage com a model para buscar os dados que necessita;
+
+   4. A model busca os dados solicitados pela controller;
+
+   5. A controller verifica se é possível realizar a exclusão do perfil e enviará para a view a resposta que deverá ser exibida ao usuário.
   
+## 4 Visão Lógica
+
+O sistema Quetzal será executado via web em browser, que por sua vez fará requisições ao sistema no servidor. Nessa sessão será explicada cada uma das camadas que estão  sendo executadas no servidor.
+
+### 4.1 view
+
+Esta é a primeira das camadas encontradas após ser feita uma requisição para o sistema. Consiste na conexão simples entre as páginas do browser e as classes ruby por trás do sistema. Essas classes são responsáveis por chamar as controllers para que estas realizem as ações.
+
+### 4.2 controller
+
+As classes do pacote controller são responsáveis por toda a lógica do sistema. Serão sempre instanciadas por uma view. Estas classes farão toda a manipulação dos dados, realizando a conexão entre a model, para obter todos os dados a serem trabalhados, e a view para apresentar os dados obtidos ao usuário.
+
+### 4.3 model
+
+As classes presentes no pacote model são as classes mais simples do sistema, porém de grande importância já que elas são responsáveis por ter as entidades representadas no sistema.
+Estas classes serão instanciadas pelas classes no pacote controller.
