@@ -146,3 +146,7 @@ Seguem os dados das equipes que serão armazenados no sistema:
 O idTeam será utilizado para armazenar o registro ID das equipes para facilitar o acesso a mesma.
 ####idFather:
 Caso seja uma subequipe, o idFather será utilizado para acessar o ID da equipe que está acima dessa subequipe .
+
+## 6 Qualidade
+
+A arquitetura proposta neste documento impacta direto em vários quesitos de qualidade do software, como por exemplo extensibilidade, confiabilidade, e a capacidade de ser alterado, alterando um módulo sem comprometer os outros pacotes. A arquitetura do sistema garante melhor rendimento do mesmo, facilitando a resulução de bugs que são encontrados no sistema.
