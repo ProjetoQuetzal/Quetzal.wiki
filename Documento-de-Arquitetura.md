@@ -119,10 +119,30 @@ O pacote model, que fará toda conexão com o banco de dados irá obter dados do
 
 ### 5.1 Usuários
 
-Seguem os dados dos usuários que serão armazenados no sistema:
+Seguem os dados dos uauários que serão armazenados no sistema:
 
 ####idUser:
 O idUser será utilizado para armazenar o registro ID do usuário, para facilitar a procura pelo mesmo.
 ####name:
 O campo name será utilizado para armazenar o nome completo do usuário.
+####email:
+O campo email será utilizado para armazenar o email do usuário.
+####password:
+O campo password será utilizado para armazenar a senha do usuário.
 
+### 5.2 Membros
+
+Seguem os dados dos membros das equipes que serão armazenados no sistema:
+####idTeam:
+O idTeam será utilizado para acessar o registro ID das equipes que o usuário partipa e trazer suas informações.
+####idRole:
+O idTeam será utilizado para armazenar o papel do membro dentro da equipe.
+
+
+### 5.3 Equipes
+
+Seguem os dados das equipes que serão armazenados no sistema:
+####idTeam:
+O idTeam será utilizado para armazenar o registro ID das equipes para facilitar o acesso a mesma.
+####idFather:
+Caso seja uma subequipe, o idFather será utilizado para acessar o ID da equipe que está acima dessa subequipe .
