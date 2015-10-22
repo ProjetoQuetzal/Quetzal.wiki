@@ -14,6 +14,8 @@
 
 ## 2 Representação da Arquitetura
 
+![Arquitetura](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/arquitetura.png)
+
 ## 3 Visão de Casos de Uso
 
 ### 3.1 Descrição resumida dos Casos de Uso:
