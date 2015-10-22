@@ -112,3 +112,15 @@ As classes do pacote controller são responsáveis por toda a lógica do sistema
 
 As classes presentes no pacote model são as classes mais simples do sistema, porém de grande importância já que elas são responsáveis por ter as entidades representadas no sistema.
 Estas classes serão instanciadas pelas classes no pacote controller.
+
+## 5 Visão de dados
+
+O pacote model, que fará toda conexão com o banco de dados irá obter dados dos usuários e das equipes. Com estes dados será possível a conclusão de todas as funcionalidades propostas pelo Quetzal.
+
+### 5.1 Usuários
+
+Seguem os dados dos usuários que serão armazenados no sistema:
+
+####ID:
+O ID será utilizado para armazenar o registro ID do deputado, para facilitar a procura pelo mesmo.
+
