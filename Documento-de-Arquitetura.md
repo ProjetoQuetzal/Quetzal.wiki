@@ -121,6 +121,8 @@ O pacote model, que fará toda conexão com o banco de dados irá obter dados do
 
 Seguem os dados dos usuários que serão armazenados no sistema:
 
-####ID:
-O ID será utilizado para armazenar o registro ID do deputado, para facilitar a procura pelo mesmo.
+####idUser:
+O idUser será utilizado para armazenar o registro ID do usuário, para facilitar a procura pelo mesmo.
+####name:
+O campo name será utilizado para armazenar o nome completo do usuário.
 
