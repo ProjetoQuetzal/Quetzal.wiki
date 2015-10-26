@@ -22,6 +22,7 @@ MSG - Mensagem.
 
 NC - Necessidades. Sigla utilizada para auxiliar na rastreabilidade das necessidades do sistema.
 
+RBAC - Role-based access control.
 
 RF - Requisitos Funcionais. Sigla utilizada para auxiliar na rastreabilidade dos requisitos do sistema.
 
@@ -114,7 +115,7 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### Q
 
-Quetzal - 
+**Quetzal - Espécie de pássaro que é o nome e a logo do nosso projeto.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
