@@ -262,7 +262,7 @@ TMES - Técnica de Medição e Estimativas de Software.
 
 **Requisitos Não-Funcionais -**  São os requisitos relacionados ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção e tecnologias envolvidas.
 
-**Ruby - ** O Ruby é uma linguagem interpretada (atualmente), orientada a objetos, com características de linguagens funcionais e extremamente dinâmica.
+**Ruby -** O Ruby é uma linguagem interpretada (atualmente), orientada a objetos, com características de linguagens funcionais e extremamente dinâmica.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
