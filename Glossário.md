@@ -125,6 +125,8 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### S
 
+**Seminários de software 
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### T
@@ -171,6 +173,10 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### C
 
+**Caso de uso -** Define de forma resumida as funcionalidades de um sistema.
+
+**Composite -** É um padrão de projeto de software utilizado para representar um objeto que é constituído pela composição de objetos similares a ele.
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### D
@@ -182,6 +188,11 @@ TMES - Técnica de Medição e Estimativas de Software.
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### F
+
+**Fishbone -** Modelo da espinha de peixe utilizados para identificar os problemas de um projeto.
+
+**Framework -** É uma abstração que une códigos comuns entre vários projetos de software provendo uma funcionalidade genérica.
+
 **Fluxo Alternativo -** Lista de atividades sequenciais a serem executadas caso algo ocorra diferente do previsto no Fluxo Principal.
 
 **Fluxo de Exceção -** Lista de atividades sequenciais que serão executadas caso ocorra alguma exceção prevista no Fluxo Principal ou nos Fluxos Alternativos.
@@ -209,6 +220,8 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### K
 
+**Kanban -** Foi desenvolvido a partir do conceito simples de aplicação da gestão visual no controle de produção.
+
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### L
@@ -217,6 +230,8 @@ TMES - Técnica de Medição e Estimativas de Software.
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### M
+
+**Metaframework -** Framework de frameworks.
 
 **Mobile -** Refere-se a dispisitivos móveis, como celulares e _smartphones_. Ex.: Aplicações mobile são softwares desenvolvidos para dispositivos móveis.
 
@@ -241,7 +256,13 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### R
 
+**Rails -**O Rails é um "meta-framework" (ou seja, um framework de frameworks), composto de vários frameworks.
+
 **Requisitos Funcionais -**  Requisito de sistema de software que especifica uma função que o sistema ou componente deve ser capaz de realizar.
+
+**Requisitos Não-Funcionais -**  São os requisitos relacionados ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção e tecnologias envolvidas.
+
+**Ruby - ** O Ruby é uma linguagem interpretada (atualmente), orientada a objetos, com características de linguagens funcionais e extremamente dinâmica.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
