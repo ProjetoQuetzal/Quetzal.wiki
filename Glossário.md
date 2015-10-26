@@ -115,7 +115,7 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### Q
 
-**Quetzal - Espécie de pássaro que é o nome e a logo do nosso projeto.
+**Quetzal -** Espécie de pássaro que é o nome e a logo do nosso projeto.
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
@@ -125,7 +125,7 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### S
 
-**Seminários de software 
+**Seminários de software - 
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
