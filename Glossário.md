@@ -125,7 +125,7 @@ TMES - Técnica de Medição e Estimativas de Software.
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
 ### S
 
-**Seminários de software - 
+**Seminários de software** 
 
 ****
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
