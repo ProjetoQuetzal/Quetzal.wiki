@@ -278,6 +278,3 @@ Quetzal -
 
 ***
 [Voltar ao Topo](Glossário#bem-vindo-ao-glossário)
-
-##Referências:
-Leia mais em: Artigo Engenharia de Software 3 - Requisitos Não Funcionais http://www.devmedia.com.br/artigo-engenharia-de-software-3-requisitos-nao-funcionais/9525#ixzz3mDoy4DJW
