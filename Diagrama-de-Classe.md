@@ -29,5 +29,6 @@ No sistema Quetzal identificamos a necessidade de utilização para tal padrão 
 >**_Component:_** Representado pela classe **_Role_**, é a interface dos possíveis papéis
 >**_Composite:_** Representado pela classe **_Role_Administrator_**, é o composto de controle de papéis
 >**_Leafs:_** Representado pelas classes **_Role_Member_** e _**Role_Observer_**, são as menores partes dos papéis
+
 4.2.**Padrão de Controle de Acesso Baseado em Papéis - _RBAC_**
 
