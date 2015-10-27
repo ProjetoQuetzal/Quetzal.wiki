@@ -1,2 +1,20 @@
 ## Diagrama de Classe
+
+### Histórico de Versão
+
+| Data| Versão| Descrição| Autor|
+|:---:|:-----:|:--------:|:----:|
+| 13/09/2015| 0.1| Criação do Diagrama| Bruno Contessotto|
+| 26/10/2015| 0.2| RBAC1 e Composite adicionado| Bruno Contessotto|
+***
+
+### 1 - Introdução
+O Diagrama de Classe é um driagrama estrutural estático, que representa uma visão estáticada do sistema. Mas sua utilização não é apenas para visualização, ou descrever e documentar diferentes aspectos do sistema, mas também para auxiliar no desenvolver do código executavel do software.
+Em sua composição contêm coleções de classes, interfaces, associações, colaboração e restrições que descrevem o sistema como um todo.
+
+### 2 - Propósito
+Como dito antes, o Diagrama de Classes é um diagrama estático, que ajuda na análise e _design_ da visão estática do sistema, descreve suas responsabilidades e operações, e auxilia tanto no desenvolver quanto na engenharia reversa de um sistema. 
+
+### 3 - O Diagrama de Classe do Sistema Quetzal
 ![](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/diagrama_classe.jpg)
+
