@@ -20,9 +20,9 @@ Como dito antes, o Diagrama de Classes é um diagrama estático, que ajuda na an
 
 ### 4 - Padrões de _Design_
 
-4.1. ** Padrões _Gang of Four_ **
+>4.1. **Padrões _Gang of Four_**
 
-4.1.1 **_Composite_**
+>4.1.1 **_Composite_**
 
-4.2.** Padrão de Controle de Acesso Baseado em Papéis - _RBAC_ **
+>4.2.**Padrão de Controle de Acesso Baseado em Papéis - _RBAC_**
 
