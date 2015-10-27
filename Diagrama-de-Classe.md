@@ -38,3 +38,8 @@ No sistema Quetzal identificamos a necessidade de utilização para tal padrão 
 
 4.2.**Padrão de Controle de Acesso Baseado em Papéis - _RBAC_**
 
+Um modelo de controle de acesso é uma abstração de um mecanismo de acesso na qual empõe políticas de controle de acesso especificando quem pode acessar qual informação e uma determinada circustancia.
+O padrão de controle de acesso baseado em papéis - _RBAC_ empõe controle de acesso baseado em papéis, onde a cada papel é definido permissões, e os usuários são atribuidos a tais papéis. A motivação para tal modelo surgi pois: em uma organização é comum os diversos membros trocarem de papéi com frequência, mas as atribuições de cada papel continuarem as mesmas.
+
+No sistema Quetzal foi encontrado a necessidade de implementar um padrão _RBAC1_, ou hierarquico, pois há uma hierarquia recursiva entre os diferentes papéis.
+
