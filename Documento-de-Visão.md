@@ -172,7 +172,3 @@ A tabela contida nessa seção apresenta todos os requisitos identificados a par
 | CR13 | RF17 | O sistema deverá permitir que o administrador atualize os dados do projeto|
 | CR14 | RF18 | O sistema deverá permitir que o administrador arquive um projeto cancelado ou finalizado|
 Tabela 8 - Requisitos Funcionais do sistema
-
-## 7 - Referências
-
-
