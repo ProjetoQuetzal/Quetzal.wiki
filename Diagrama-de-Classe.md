@@ -18,7 +18,7 @@ Em sua composição contêm coleções de classes, interfaces, associações, co
 Como dito antes, o Diagrama de Classes é um diagrama estático, que ajuda na análise e _design_ da visão estática do sistema, descreve suas responsabilidades e operações, e auxilia tanto no desenvolver quanto na engenharia reversa de um sistema. 
 
 ### 3 - O Diagrama de Classe do Sistema Quetzal
-![](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/diagrama_classe.jpg)
+![](https://github.com/ProjetoQuetzal/Docs-Imagens/blob/master/Class%20DiagraFinal.png)
 
 ### 4 - Padrões de _Design_
 
@@ -42,4 +42,3 @@ Um modelo de controle de acesso é uma abstração de um mecanismo de acesso na 
 O padrão de controle de acesso baseado em papéis - _RBAC_ impõe controle de acesso baseado em papéis, onde a cada papel é definido permissões, e os usuários são atribuidos a tais papéis. A motivação para tal modelo surge pois em uma organização é comum os diversos membros trocarem de papéis com frequência, mas as atribuições de cada papel continuam as mesmas.
 
 No sistema Quetzal foi encontrado a necessidade de implementar um padrão _RBAC1_, ou hierárquico, pois há uma hierarquia recursiva entre os diferentes papéis.
-
